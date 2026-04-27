@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>四季与你</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 开场页 -->
+  <div id="intro" class="intro">
+    <canvas id="introCanvas"></canvas>
+
+    <div class="intro-glow"></div>
+
+    <div class="intro-content">
+      <div class="intro-title">Ray · Anmicius</div>
+
+      <div class="intro-lines">
+        <p>终点是最新的起点，自由是唯一的信仰，</p>
+        <p>请与我相伴</p>
+        <p class="intro-en">Please stay with me</p>
+      </div>
+
+      <button id="enterBtn" class="enter-btn">Click to Enter</button>
+    </div>
+  </div>
+
+  <!-- 背景音乐 -->
+  <audio id="bgm" src="music/bgm.mp3" loop preload="auto"></audio>
+
+  <!-- 音乐按钮 -->
+  <button id="musicBtn" class="music-btn">♪</button>
+
+  <!-- 切换柔光层 -->
+  <div id="transitionFlash" class="transition-flash"></div>
+
+  <!-- 粒子层 -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- 四季页面容器 -->
+  <main class="slider" id="slider">
+    <section class="season spring">
+      <div class="season-text">
+        <h1>Spring</h1>
+        <p>我心宁静，盈爱满怀</p>
+      </div>
+    </section>
+
+    <section class="season summer">
+      <div class="season-text">
+        <h1>Summer</h1>
+        <p>陌路相逢，殊途同归</p>
+      </div>
+    </section>
+
+    <section class="season autumn">
+      <div class="season-text">
+        <h1>Autumn</h1>
+        <p>在硝烟与剑光里，沉默心意震耳欲聋</p>
+      </div>
+    </section>
+
+    <section class="season winter">
+      <div class="season-text">
+        <h1>Winter</h1>
+        <p>千年万岁，与君执手</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- 底部进度点 -->
+  <div class="dots" id="dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+
+  <!-- 左右提示 -->
+  <div class="hint">← / → 或滑动切换四季· 单击触发彩蛋</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
